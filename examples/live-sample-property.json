@@ -1,0 +1,422 @@
+[
+  {
+    "input": "https://www.zillow.com/homedetails/7706-Cloudberry-Cir-Austin-TX-78745/29503576_zpid/",
+    "zpid": "29503576",
+    "url": "https://www.zillow.com/homedetails/7706-Cloudberry-Cir-Austin-TX-78745/29503576_zpid/",
+    "homeStatus": "FOR_SALE",
+    "mlsStatus": "Active",
+    "isUnderContract": false,
+    "homeType": "SINGLE_FAMILY",
+    "listingTags": [
+      "agent listing"
+    ],
+    "address": "7706 Cloudberry Cir, Austin, TX 78745",
+    "street": "7706 Cloudberry Cir",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78745",
+    "neighborhood": "Dittmar-Slaughter",
+    "subdivision": "Beaconridge V",
+    "county": "Travis County",
+    "countyFips": "48453",
+    "parcelId": "339409",
+    "latitude": 30.185076,
+    "longitude": -97.790596,
+    "price": 375000,
+    "zestimate": 369300,
+    "rentZestimate": 2188,
+    "pricePerSqft": 344,
+    "lastSoldDate": "2017-10-17",
+    "taxAssessedValue": 353593,
+    "taxAnnualAmount": 7236,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "livingArea": 1090,
+    "lotSize": 14287,
+    "yearBuilt": 1980,
+    "stories": 1,
+    "daysOnZillow": 12,
+    "pageViews": 1857,
+    "favorites": 190,
+    "agentName": "Jenny Kim",
+    "agentPhone": "(512) 971-0299",
+    "brokerName": "eXp Realty, LLC",
+    "brokerPhone": "(888) 519-7431",
+    "mlsId": "9949157",
+    "mlsName": "Unlock MLS",
+    "listingUpdated": "2026-12-19 11:30:42",
+    "description": "Remodeled single-story home on a quiet residential loop on a rare 1/3-acre lot in South Austin, with a brand new composition roof, a detached 150 sf finished backyard studio (not included in total square footage), and an oversized covered patio. Limestone curb appeal, a 2-car garage, and light wood-style floors throughout set the tone for a bright, move-in-ready home with no HOA. The renovated kitchen is the showpiece: sage green lower cabinets, natural wood uppers, white quartz countertops, a diamond-pattern tile backsplash, stainless steel appliances, a gas range with a chimney vent hood, and a built-in microwave in the island. The stainless steel refrigerator, washer, and dryer all convey. A sunny breakfast nook overlooks the backyard, and floor-to-ceiling pantry cabinets sit beside the laundry space. The open living room flows easily into the kitchen and dining area, ideal for hosting. The primary bedroom has its own updated bath with a glass walk-in shower, zellige-style stacked tile, and matte black rain shower fixtures. Two more bedrooms share a full hall bath with a tub/shower combo. Outside is where this home stands apart. A long covered patio with a ceiling fan stretches across the back of the house, and the fenced, tree-shaded backyard has room to garden, play, and entertain, plus a playscape. The detached studio is finished inside with power, clerestory windows, a glass entry door, and a window A/C unit, ready to be a home office, gym, art studio, or creative workspace. All this in established Beaconridge, minutes from Dittmar Park, South Congress, and St. Elmo, with quick access to I-35, MoPac, and William Cannon. Big-lot South Austin living in 78745 with the updates already done.",
+    "highlights": [],
+    "priceHistory": [
+      {
+        "date": "2026-12-11",
+        "event": "Listed for sale",
+        "price": 375000,
+        "pricePerSqft": 344,
+        "changeRate": 0.5120967741935484,
+        "source": "Unlock MLS"
+      },
+      {
+        "date": "2017-10-17",
+        "event": "Sold",
+        "price": null,
+        "pricePerSqft": null,
+        "changeRate": 0,
+        "source": "Agent Provided"
+      },
+      {
+        "date": "2017-09-16",
+        "event": "Pending sale",
+        "price": 248000,
+        "pricePerSqft": 228,
+        "changeRate": 0,
+        "source": "Realty Austin"
+      },
+      {
+        "date": "2017-09-13",
+        "event": "Listed for sale",
+        "price": 248000,
+        "pricePerSqft": 228,
+        "changeRate": 0,
+        "source": "Realty Austin"
+      }
+    ],
+    "taxHistory": [
+      {
+        "year": 2026,
+        "taxPaid": 7499.93,
+        "assessedValue": 353593
+      },
+      {
+        "year": 2025,
+        "taxPaid": 7695.62,
+        "assessedValue": 376041
+      },
+      {
+        "year": 2024,
+        "taxPaid": 8112.57,
+        "assessedValue": 409351
+      },
+      {
+        "year": 2023,
+        "taxPaid": 7717.66,
+        "assessedValue": 426567
+      },
+      {
+        "year": 2022,
+        "taxPaid": 9742.24,
+        "assessedValue": 493297
+      }
+    ],
+    "schools": [
+      {
+        "name": "Williams Elementary School",
+        "rating": 5,
+        "grades": "PK-5",
+        "level": "Primary",
+        "type": "Public",
+        "distance": 0.3,
+        "district": "Austin Independent School District",
+        "enrollment": 376,
+        "link": "https://www.greatschools.org/texas/austin/587-Williams-Elementary-School/"
+      },
+      {
+        "name": "Bedichek Middle School",
+        "rating": 3,
+        "grades": "6-8",
+        "level": "Middle",
+        "type": "Public",
+        "distance": 0.7,
+        "district": "Austin Independent School District",
+        "enrollment": 671,
+        "link": "https://www.greatschools.org/texas/austin/526-Bedichek-Middle-School/"
+      },
+      {
+        "name": "Crockett High School",
+        "rating": 4,
+        "grades": "9-12",
+        "level": "High",
+        "type": "Public",
+        "distance": 2,
+        "district": "Austin Independent School District",
+        "enrollment": 1529,
+        "link": "https://www.greatschools.org/texas/austin/537-Crockett-High-School/"
+      }
+    ],
+    "facts": {
+      "bathroomsFull": 2,
+      "bathroomsHalf": 0,
+      "appliances": [
+        "Dishwasher",
+        "Disposal",
+        "Dryer",
+        "Exhaust Fan",
+        "Microwave",
+        "Range",
+        "RNGHD",
+        "Refrigerator",
+        "Stainless Steel Appliance(s)",
+        "Washer"
+      ],
+      "bathroomsFloat": 2,
+      "canRaiseHorses": false,
+      "cityRegion": "Austin",
+      "cooling": [
+        "Central Air"
+      ],
+      "coveredParkingCapacity": 2,
+      "exteriorFeatures": [
+        "Lighting",
+        "Playground"
+      ],
+      "fencing": "Fenced, Wood",
+      "fireplaces": 0,
+      "flooring": [
+        "Laminate",
+        "Tile"
+      ],
+      "foundationDetails": [
+        "Slab"
+      ],
+      "furnished": false,
+      "garageParkingCapacity": 2,
+      "hasAdditionalParcels": false,
+      "hasAssociation": false,
+      "hasAttachedGarage": true,
+      "hasAttachedProperty": false,
+      "hasCooling": true,
+      "hasElectricOnProperty": true,
+      "hasGarage": true,
+      "hasHeating": true,
+      "hasHomeWarranty": false,
+      "hasLandLease": false,
+      "hasSpa": false,
+      "hasView": false,
+      "heating": [
+        "Central"
+      ],
+      "highSchool": "Crockett",
+      "highSchoolDistrict": "Austin ISD",
+      "horseYN": false,
+      "interiorFeatures": [
+        "Ceiling Fan(s)",
+        "Quartz Counters",
+        "Multiple Living Areas",
+        "Open Floorplan",
+        "Primary Bedroom on Main",
+        "Storage",
+        "Study/Home Office"
+      ],
+      "isNewConstruction": false,
+      "levels": "One",
+      "listingTerms": "Cash,Conventional,FHA,VA Loan",
+      "lotFeatures": [
+        "Back Yard",
+        "Front Yard",
+        "Level",
+        "Trees-Large (Over 40 Ft)"
+      ],
+      "mainLevelBedrooms": 3,
+      "middleOrJuniorSchool": "Covington",
+      "middleOrJuniorSchoolDistrict": "Austin ISD",
+      "onMarketDate": "2026-12-11",
+      "otherStructures": [
+        "See Remarks"
+      ],
+      "parcelNumber": "04241210050000",
+      "parkingCapacity": 2,
+      "parkingFeatures": [
+        "Attached",
+        "Driveway",
+        "Garage",
+        "Garage Faces Front"
+      ],
+      "patioAndPorchFeatures": [
+        "Covered",
+        "Patio",
+        "Rear Porch"
+      ],
+      "pricePerSquareFoot": 344,
+      "propertyCondition": "Updated/Remodeled",
+      "propertySubType": [
+        "Single Family Residence"
+      ],
+      "roofType": "Composition",
+      "rooms": [
+        {
+          "roomFeatures": [
+            "Full Bath",
+            "Recessed Lighting"
+          ],
+          "roomLevel": "Main",
+          "roomType": "PrimaryBedroom"
+        },
+        {
+          "roomFeatures": [
+            "Ceiling Fan(s)",
+            "Full Bath",
+            "Recessed Lighting"
+          ],
+          "roomLevel": "Main",
+          "roomType": "PrimaryBathroom"
+        },
+        {
+          "roomFeatures": [
+            "Galley Type Kitchen",
+            "Recessed Lighting"
+          ],
+          "roomLevel": "Main",
+          "roomType": "Kitchen"
+        }
+      ],
+      "sewer": [
+        "Public Sewer"
+      ],
+      "specialListingConditions": "Standard",
+      "stories": 1,
+      "storiesDecimal": 1,
+      "subdivisionName": "Beaconridge V",
+      "taxAnnualAmount": 7236,
+      "taxAssessedValue": 353593,
+      "utilities": [
+        "Electricity Available",
+        "Natural Gas Available",
+        "Sewer Connected",
+        "Water Connected"
+      ],
+      "waterSource": [
+        "Public"
+      ],
+      "windowFeatures": [
+        "See Remarks"
+      ],
+      "elementarySchool": "Williams",
+      "elementarySchoolDistrict": "Austin ISD"
+    },
+    "climateRisk": {
+      "flood": {
+        "score": 1,
+        "label": "MINIMAL"
+      },
+      "femaZone": "X_UNSHADED",
+      "fire": {
+        "score": 4,
+        "label": "MODERATE"
+      },
+      "wind": {
+        "score": 8,
+        "label": "SEVERE"
+      },
+      "air": {
+        "score": 2,
+        "label": "MINOR"
+      },
+      "heat": {
+        "score": 8,
+        "label": "SEVERE"
+      }
+    },
+    "openHouses": [],
+    "nearbyHomes": [
+      {
+        "zpid": "29503575",
+        "address": "7704 Cloudberry Cir",
+        "price": 385300,
+        "bedrooms": null,
+        "bathrooms": 2,
+        "livingArea": 1430,
+        "homeStatus": "OTHER",
+        "url": "https://www.zillow.com/homedetails/7704-Cloudberry-Cir-Austin-TX-78745/29503575_zpid/"
+      },
+      {
+        "zpid": "29503577",
+        "address": "7708 Cloudberry Cir",
+        "price": 363800,
+        "bedrooms": null,
+        "bathrooms": 2,
+        "livingArea": 1200,
+        "homeStatus": "OTHER",
+        "url": "https://www.zillow.com/homedetails/7708-Cloudberry-Cir-Austin-TX-78745/29503577_zpid/"
+      },
+      {
+        "zpid": "29503574",
+        "address": "7702 Cloudberry Cir",
+        "price": 345600,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "livingArea": 1095,
+        "homeStatus": "OTHER",
+        "url": "https://www.zillow.com/homedetails/7702-Cloudberry-Cir-Austin-TX-78745/29503574_zpid/"
+      }
+    ],
+    "photos": [
+      "https://photos.zillowstatic.com/fp/9fc796e9cfd9a01c0d711f93bc21a056-uncropped_scaled_within_1536_1152.jpg",
+      "https://photos.zillowstatic.com/fp/2ddd5c7204697579a41452cf88bf1d26-uncropped_scaled_within_1536_1152.jpg",
+      "https://photos.zillowstatic.com/fp/2f510cca1460d121021b4cb4108f3407-uncropped_scaled_within_1536_1152.jpg"
+    ],
+    "photoCount": 40,
+    "virtualTourUrl": "https://www.zillow.com/view-3d-home/319a06e2-8b71-4e73-a3ac-3eed824a97fd",
+    "floorPlanUrl": "https://www.zillow.com/view-floor-plan/7a0cd44c-3929-4539-be60-aa8317e5cfc4",
+    "detailsLevel": "full",
+    "scrapedAt": "2026-12-24T14:28:03+00:00",
+    "grossRentalYield": 7,
+    "priceToRentRatio": 14.3,
+    "yieldBasis": "listPrice",
+    "staleListing": false,
+    "priceCuts": 0,
+    "priceCutPercent": 0,
+    "walkScore": 60,
+    "walkScoreDescription": "Somewhat Walkable",
+    "transitScore": 36,
+    "transitScoreDescription": "Some Transit",
+    "bikeScore": 49,
+    "bikeScoreDescription": "Somewhat Bikeable",
+    "comparables": [
+      {
+        "zpid": "29501355",
+        "address": "7306 Loganberry Dr, Austin, TX 78745",
+        "homeStatus": "RECENTLY_SOLD",
+        "homeType": "SINGLE_FAMILY",
+        "price": null,
+        "bedrooms": null,
+        "bathrooms": 2,
+        "livingArea": 1214,
+        "lotSize": 7731,
+        "latitude": 30.18739,
+        "longitude": -97.786354,
+        "distanceMiles": 0.3,
+        "url": "https://www.zillow.com/homedetails/7306-Loganberry-Dr-Austin-TX-78745/29501355_zpid/"
+      },
+      {
+        "zpid": "29498927",
+        "address": "7003 Castlekeep Way, Austin, TX 78745",
+        "homeStatus": "RECENTLY_SOLD",
+        "homeType": "SINGLE_FAMILY",
+        "price": null,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "livingArea": 1092,
+        "lotSize": 6969,
+        "latitude": 30.19425,
+        "longitude": -97.790375,
+        "distanceMiles": 0.63,
+        "url": "https://www.zillow.com/homedetails/7003-Castlekeep-Way-Austin-TX-78745/29498927_zpid/"
+      },
+      {
+        "zpid": "29508415",
+        "address": "720 Great Britain Blvd, Austin, TX 78748",
+        "homeStatus": "OTHER",
+        "homeType": "SINGLE_FAMILY",
+        "price": 348200,
+        "bedrooms": null,
+        "bathrooms": 2,
+        "livingArea": 1138,
+        "lotSize": 7322,
+        "latitude": 30.18023,
+        "longitude": -97.79994,
+        "distanceMiles": 0.65,
+        "url": "https://www.zillow.com/homedetails/720-Great-Britain-Blvd-Austin-TX-78748/29508415_zpid/"
+      }
+    ]
+  }
+]

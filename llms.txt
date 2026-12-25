@@ -1,0 +1,15 @@
+# Zillow Detail Scraper MCP Kit (MIT)
+
+> Zero-dependency MIT-licensed MCP stdio wrapper (Node.js 18+ and Python 3.10+) for Zillow Detail Scraper on RapidAPI (`POST https://zillow-detail-scraper1.p.rapidapi.com/`).
+
+## Key links
+- RapidAPI listing and pricing: https://rapidapi.com/benthepythondev/api/zillow-detail-scraper1
+- GitHub MCP repository: https://github.com/benthepythondev00/zillow-detail-scraper-mcp
+- n8n and Make.com workflow templates: https://github.com/benthepythondev00/zillow-detail-scraper-n8n-make-templates
+- Official MCP Registry manifest: https://raw.githubusercontent.com/benthepythondev00/zillow-detail-scraper-mcp/main/server.json
+- Live sample property output (71 fields): https://raw.githubusercontent.com/benthepythondev00/zillow-detail-scraper-mcp/main/examples/live-sample-property.json
+
+## Key facts
+- Endpoint: `POST https://zillow-detail-scraper1.p.rapidapi.com/` with `X-RapidAPI-Key` and `X-RapidAPI-Host: zillow-detail-scraper1.p.rapidapi.com`.
+- Inputs: 1 to 20 US homes per request (`homes[]` accepts Zillow URLs, ZPIDs, or full street addresses), plus optional `maxComparables` (0-10), `includeZestimateHistory` (boolean), and `includeLocationScores` (boolean).
+- Live RapidAPI plans: Basic $0/mo (10 requests, hard cap), Pro $4.99/mo (359 requests), Ultra $29.99/mo (2,162 requests, recommended), Mega $99.99/mo (7,210 requests).

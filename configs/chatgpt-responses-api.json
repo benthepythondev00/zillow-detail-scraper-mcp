@@ -1,0 +1,23 @@
+{
+  "model": "gpt-4.1",
+  "input": "Fetch Zillow property details for 7706 Cloudberry Cir, Austin, TX 78745 and compute gross and net rental yield.",
+  "tools": [
+    {
+      "type": "function",
+      "name": "get_zillow_property_details",
+      "description": "POST https://zillow-detail-scraper1.p.rapidapi.com/ with X-RapidAPI-Key to fetch up to 20 Zillow properties.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "homes": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "maxComparables": { "type": "integer", "minimum": 0, "maximum": 10 },
+          "includeLocationScores": { "type": "boolean" }
+        },
+        "required": ["homes"]
+      }
+    }
+  ]
+}

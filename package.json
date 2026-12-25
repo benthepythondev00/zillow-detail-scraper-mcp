@@ -1,0 +1,53 @@
+{
+  "name": "zillow-detail-scraper-mcp",
+  "version": "1.0.0",
+  "description": "Open-source MIT MCP stdio wrapper (Node.js 18+ & Python 3.10+, zero dependencies) and 8 AI client configs for Zillow Detail Scraper on RapidAPI.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "zillow-detail-scraper-mcp": "./src/server.mjs"
+  },
+  "files": [
+    "src/",
+    "python/",
+    "configs/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "llms.txt",
+    "prompts.md",
+    "server.json",
+    "glama.json",
+    "schema.jsonld"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node tests/test_wrapper.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "zillow",
+    "zillow-api",
+    "real-estate",
+    "zestimate",
+    "rental-yield",
+    "rapidapi",
+    "claude-desktop",
+    "cursor"
+  ],
+  "homepage": "https://rapidapi.com/benthepythondev/api/zillow-detail-scraper1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/zillow-detail-scraper-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/benthepythondev00/zillow-detail-scraper-mcp/issues"
+  },
+  "dependencies": {}
+}

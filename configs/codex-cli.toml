@@ -1,0 +1,6 @@
+[mcp_servers.zillow-detail-scraper]
+command = "node"
+args = ["/ABS/PATH/TO/zillow-detail-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.zillow-detail-scraper.env]
+RAPIDAPI_KEY = "YOUR_RAPIDAPI_KEY"

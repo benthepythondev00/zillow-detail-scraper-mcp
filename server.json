@@ -1,0 +1,50 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/zillow-detail-scraper",
+  "title": "Zillow Detail Scraper MCP (RapidAPI)",
+  "description": "MIT-licensed zero-dependency MCP stdio wrapper for Zillow Detail Scraper on RapidAPI: fetch 71 property fields (price, Zestimate, rent Zestimate, yield, comps, schools, climate risk, agent phone) for up to 20 US homes per call.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/zillow-detail-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://rapidapi.com/benthepythondev/api/zillow-detail-scraper1",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "zillow-detail-scraper-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "RAPIDAPI_KEY",
+          "description": "RapidAPI key subscribed to Zillow Detail Scraper (Basic free plan includes 10 requests/month at https://rapidapi.com/benthepythondev/api/zillow-detail-scraper1). Optional for local keyless tools (get_sample_property, get_pricing_plans, calculate_rental_yield).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "rapidapiUrl": "https://rapidapi.com/benthepythondev/api/zillow-detail-scraper1",
+      "rapidapiHost": "zillow-detail-scraper1.p.rapidapi.com",
+      "tools": [
+        "get_zillow_property_details",
+        "screen_zillow_investment_deals",
+        "get_sample_property",
+        "get_pricing_plans",
+        "calculate_rental_yield"
+      ],
+      "pricing": {
+        "basic": "$0/mo (10 requests, hard cap)",
+        "pro": "$4.99/mo (359 requests, soft limit)",
+        "ultra": "$29.99/mo (2,162 requests, soft limit, recommended)",
+        "mega": "$99.99/mo (7,210 requests, soft limit)"
+      },
+      "n8nMakeTemplatesRepo": "https://github.com/benthepythondev00/zillow-detail-scraper-n8n-make-templates"
+    }
+  }
+}

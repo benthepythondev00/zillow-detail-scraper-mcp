@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "zillow-detail-scraper-mcp",
+      "description": "Open-source MIT MCP stdio wrapper (Node.js 18+ and Python 3.10+, zero dependencies) and 8 AI client configs for Zillow Detail Scraper on RapidAPI.",
+      "codeRepository": "https://github.com/benthepythondev00/zillow-detail-scraper-mcp",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": ["JavaScript", "Python"],
+      "runtimePlatform": ["Node.js 18+", "Python 3.10+"],
+      "author": {
+        "@type": "Organization",
+        "name": "benthepythondev",
+        "url": "https://rapidapi.com/benthepythondev/api/zillow-detail-scraper1"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Zillow Detail Scraper API",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Web",
+      "url": "https://rapidapi.com/benthepythondev/api/zillow-detail-scraper1",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Basic",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro",
+          "price": "4.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Ultra",
+          "price": "29.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Mega",
+          "price": "99.99",
+          "priceCurrency": "USD"
+        }
+      ]
+    }
+  ]
+}
